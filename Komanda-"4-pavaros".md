@@ -10,5 +10,5 @@ Martynas Petrusevičius
 IFZ 1/1
 
 # P175B314 Programavimo inžinerijos dėstytojai
-Sturienė Rima
-Narbutaitė Lina
+* Sturienė Rima
+* Narbutaitė Lina
