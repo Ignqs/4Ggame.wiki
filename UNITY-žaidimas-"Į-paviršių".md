@@ -1,1 +1,2 @@
 Į paviršių yra pirmo asmens šaudyklė, kurią sukūrė "4 pavaros" komanda. Žaidime veikėjas turi išgyventi spąstus ir priešus, kol jis ieško išėjimo iš nežinomos katakombos. Žaidėjas kovos su didelėmis žiurkėmis naudojantis šaunamuoju ginklu, naudos eleksyrus pagamintus iš kas žino kokių medžiagų ir galiausiai, radus senus raktus, pabėgti.
+![image](https://github.com/Ignqs/4Ggame/assets/126258498/1d58ce9f-72f0-4a04-a91b-e34912990b8f)
