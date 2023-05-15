@@ -51,4 +51,6 @@ Mūsų komandos užduotis buvo sukurti 3D pirmo asmens šaudyklės žaidimą. Ve
 
 •	Sukurti pagrindinį meniu.
 
+= Naudojamos programos
+
 Projekto užduotis išsprendėme naudojant UNITY žaidimo variklį (C++ programavimo kalba), Blen-der, Visual Studio ir Audacity.
