@@ -36,13 +36,15 @@ PROJEKTO UŽDAVINIAI IR JŲ FUNKCINIAI REIKALAVIMAI
 •	Sukurti spąstus, kurie į nustatytą kryptį šaudys sviedinius.
 
 •	Sukurti priešus:
-               	Priešas turi reaguoti į žaidėjo atstumą iki savęs (jeigu žaidėjas yra pakankamai toli nuo priešo, jis turi nieko nedaryti),
+               	Priešas turi reaguoti į žaidėjo atstumą iki savęs (jeigu žaidėjas yra 
+                pakankamai toli nuo priešo, jis turi nieko nedaryti),
                	Priešas turi turėti gyvybių sistemą,
                	Žaidėjas turi galėti užmušti priešą su ginklu.
 •	Sukurti ginklo sistemą:
                	Ginklas turi tinkamai reaguoti į turimų kuklų skaičių,
-               	Žaidėjui paspaudus šaudymo mygtuką, ginklas turi iššauti vieną kulką. Tai turi, 
-                       jeigu žaidėjas pataikė į priešą, padaryti taikiniui žalos ir atimti vieną kulką iš naudotojo „heads up“ ekrano.
+               	Žaidėjui paspaudus šaudymo mygtuką, ginklas turi iššauti vieną kulką. 
+                Tai turi, jeigu žaidėjas pataikė į priešą, padaryti taikiniui žalos 
+                ir atimti vieną kulką iš naudotojo „heads up“ ekrano.
 •	Sukurti laimėjimo ir pralaimėjimo meniu ekranus.
 
 •	Sukurti pagrindinį meniu.
