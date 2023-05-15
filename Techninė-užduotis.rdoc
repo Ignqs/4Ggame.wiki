@@ -13,7 +13,8 @@ PROJEKTO UŽDAVINIAI IR JŲ FUNKCINIAI REIKALAVIMAI
 •	Sukurti veikiantį laikmatį „heads up“ ekrane.
 •	Surasti arba sukurti žaidimo garso efektus:
                	Žaidėjo: vaikščiojimas, objekto paėmimas, ginklo panaudojimas,
-               	Lygio ir žaidimo: meniu, lygio ir laimėjimo su pralaimėjimo muzika, durų atida-rymas, priešų garsai, spynos atidarymas.
+               	Lygio ir žaidimo: meniu, lygio ir laimėjimo su pralaimėjimo muzika, 
+                durų atida-rymas, priešų garsai, spynos atidarymas.
 •	Suprogramuoti trijų objektų paėmimo ir naudojimo funkcijas:
                	Kulkos: naujas paimtas objektas turi pridėti 15 kulkų prie dabartinio kiekio ir mažinti po 1 kiekvieną kartą, kai žaidėjas 
                         panaudoja ginklą,
