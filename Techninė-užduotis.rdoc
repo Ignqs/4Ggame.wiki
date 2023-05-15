@@ -22,9 +22,10 @@ PROJEKTO UŽDAVINIAI IR JŲ FUNKCINIAI REIKALAVIMAI
 •	Suprogramuoti trijų objektų paėmimo ir naudojimo funkcijas:
                	Kulkos: naujas paimtas objektas turi pridėti 15 kulkų prie dabartinio kiekio ir mažinti po 1
                        kiekvieną kartą, kai žaidėjas panaudoja ginklą,
-               	Eleksyras: naujas paimtas objektas turi pridėti 1 eleksyrą prie dabartinio kiekio ir, paspaudus atitinkamą mygtuką, pagydyti 
-                       žaidėją,
-               	Raktas: naujas paimtas objektas turi pridėti 1 raktą prie dabartinio kiekio ir leisti žaidėjui atrakinti specialias duris, kurios 
+               	Eleksyras: naujas paimtas objektas turi pridėti 1 eleksyrą prie dabartinio 
+                       kiekio ir, paspaudus atitinkamą mygtuką, pagydyti žaidėją,
+               	Raktas: naujas paimtas objektas turi pridėti 1 raktą prie dabartinio 
+                       kiekio ir leisti žaidėjui atrakinti specialias duris, kurios 
                        blokuoja kelią arba lygio pabaigą.
 •	Sukurti durų atsidarymo animaciją.
 
