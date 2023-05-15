@@ -1,11 +1,10 @@
 # Komandos nariai
 Martynas Petrusevičius 
 
-Emilija Kravčenko 
-
-Emilė Šalkauskaitė 
-
-Ignas Vytėnas
+* Emilija Kravčenko 
+* Emilė Šalkauskaitė 
+* Ignas Vytėnas
+* Emilė Šalkauskaitė 
 
 # Komandos grupė
 IFZ 1/1
