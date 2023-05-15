@@ -1,4 +1,4 @@
-Pradedant žaidimą
+# Pradedant žaidimą
 
 Atsidarius žaidimą jūs esate nusiunčiamas į pagrindinį meniu, kuriame
 turite tris pasirinkimus: nustatymai ir pradėti ir išeiti. Nustatymas išeiti
@@ -14,7 +14,7 @@ iš kambario reikėtų išeiti. Visos durys gali tik atsidaryti, jos atsidaro
 pačius prie jų priėjus labai arti. Žaidžiant toliau susidursite su priešais ir
 daiktais (žiūrėti Daiktai ir Priešai dėl aprašymu).
 
-Veikėjo valdymas:
+# Veikėjo valdymas
 
 W; A; S; D – Eiti į skirtingas puses;
 
@@ -31,7 +31,7 @@ R – Paspaudžius šį mygtuką panaudojate eleksyrą;
 
 Shift – laikant šį mygtuką greičiau einate.
 
-Daiktai:
+# Daiktų aprašai
 
 Raktas – Reikalingas atidaryti užrakintoms durims;
 
@@ -41,7 +41,7 @@ Kulkos – Leidžia naudotis ginklu;
 
 Eleksyras – Atstato gyvybių.
 
-Priešai:
+# Priešai
 
 Žiurkės – Mažos baltos žiurkės kurios kai pamato žaidėja prie jo pribėga ir įkanda.
 
