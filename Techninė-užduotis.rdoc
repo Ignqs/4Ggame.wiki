@@ -1,6 +1,8 @@
+= Projekto užduotis
+
 Mūsų komandos užduotis buvo sukurti 3D pirmo asmens šaudyklės žaidimą. Veikėjas turi galėti paimti ginklą, su kuriuo bus jam įmanoma apsiginti nuo atakuojančių priešų, paimti ir naudoti eleksyrus, kurie sugražins veikėjui gyvybių ir laikyti raktus, kurie bus reikalingi lygiui užbaigti. Norint skatinti žaidėjus bandyti lygius iš naujo, žaidimas seka per kiek laiko buvo užbaigtas kiekvienas lygis. 
 
-PROJEKTO UŽDAVINIAI IR JŲ FUNKCINIAI REIKALAVIMAI
+= Projekto uždaviniai ir jų funkciniai reikalavimai
 
 •	Parengti pirmo asmens veikėjo kamerą ir kontroles.
 
