@@ -37,7 +37,7 @@ PROJEKTO UŽDAVINIAI IR JŲ FUNKCINIAI REIKALAVIMAI
 
 •	Sukurti priešus:
                	Priešas turi reaguoti į žaidėjo atstumą iki savęs (jeigu žaidėjas yra 
-                pakankamai toli nuo priešo, jis turi nieko nedaryti),
+                       pakankamai toli nuo priešo, jis turi nieko nedaryti),
                	Priešas turi turėti gyvybių sistemą,
                	Žaidėjas turi galėti užmušti priešą su ginklu.
 •	Sukurti ginklo sistemą:
