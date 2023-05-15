@@ -1,7 +1,10 @@
 # Komandos nariai
 Martynas Petrusevičius 
+
 Emilija Kravčenko 
+
 Emilė Šalkauskaitė 
+
 Ignas Vytėnas
 
 # Komandos grupė
