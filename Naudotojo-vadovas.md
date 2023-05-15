@@ -14,8 +14,6 @@ iš kambario reikėtų išeiti. Visos durys gali tik atsidaryti, jos atsidaro
 pačius prie jų priėjus labai arti. Žaidžiant toliau susidursite su priešais ir
 daiktais (žiūrėti Daiktai ir Priešai dėl aprašymu).
 
-Žaidimo aspektų aprašas:
-
 Veikėjo valdymas:
 
 W; A; S; D – Eiti į skirtingas puses;
