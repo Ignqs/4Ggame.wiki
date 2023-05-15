@@ -43,8 +43,8 @@ PROJEKTO UŽDAVINIAI IR JŲ FUNKCINIAI REIKALAVIMAI
 •	Sukurti ginklo sistemą:
                	Ginklas turi tinkamai reaguoti į turimų kuklų skaičių,
                	Žaidėjui paspaudus šaudymo mygtuką, ginklas turi iššauti vieną kulką. 
-                Tai turi, jeigu žaidėjas pataikė į priešą, padaryti taikiniui žalos 
-                ir atimti vieną kulką iš naudotojo „heads up“ ekrano.
+                     Tai turi, jeigu žaidėjas pataikė į priešą, padaryti taikiniui žalos 
+                     ir atimti vieną kulką iš naudotojo „heads up“ ekrano.
 •	Sukurti laimėjimo ir pralaimėjimo meniu ekranus.
 
 •	Sukurti pagrindinį meniu.
